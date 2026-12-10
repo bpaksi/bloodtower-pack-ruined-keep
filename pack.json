@@ -61,202 +61,282 @@
     "place.village": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/place-village.jpg"
+      "file": "assets/place-village.jpg",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A thatched village at dusk seen from a rise: steep straw-roofed cottages, a stone well where the dirt paths meet, green hills behind, storm cloud with amber breaks. No people.",
+      "lore": "Greyford's kind of place: a Brynthia/Arisilon thatch village square, shutters closed, a well, cart ruts that end at the road. Building art for any village in this story."
     },
     "place.bazaar": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/place-bazaar.jpg"
+      "file": "assets/place-bazaar.jpg",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A lantern-lit market lane at dusk: striped red-and-cream canvas awnings over wooden stalls heaped with goods and crates, a lamp hanging from a post, bare trees and storm cloud behind. No people.",
+      "lore": "A lantern-lit market lane under striped canvas awnings, stalls heaped with goods, a lamp hanging from a post. In the story trade is thin, because the raiders have stopped the carts. Building art for any bazaar in this story."
     },
     "place.citadel": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/place-citadel.jpg"
+      "file": "assets/place-citadel.jpg",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A stone citadel seen from the front at dusk: towers with slate roofs and crenellations, a torch-lit gate arch, long red banners bearing a dark heraldic beast, a palisade at left, storm cloud. No Warden crest.",
+      "lore": "A stone citadel seen from the front: towers and slate roofs, a torch-lit gate arch, long red banners bearing a dark heraldic beast (not the Warden's crest). Where heroes rally. Safe, spare, tired. Building art for any citadel in this story."
     },
     "place.sanctuary": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/place-sanctuary.jpg"
+      "file": "assets/place-sanctuary.jpg",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A small stone chapel on a grassy rise at dusk: bell gable, round window, pointed door, ivy, wildflowers, a worn path, dark trees and storm cloud. No people.",
+      "lore": "A small stone chapel on a grassy rise: a bell gable, a round window, a pointed door, ivy, a worn path leading to it. The same kind of place as The Shrine, minus the Warden's oath. Building art for any sanctuary in this story."
     },
     "painting.cover": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.cover.webp"
+      "file": "assets/painting.cover.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 3840x2160. Cover painting: the ruined keep on its hill at dusk under heavy storm cloud, thatched cottages below with a few lit windows and a well, weathered stone, deep shadow. Hides the reveal.",
+      "lore": "Cover: dusk, storm cloud over the ruined keep on its hill, weathered stone, thatch below. Matches the Pick Story card; hides the reveal."
     },
     "glow.cover": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/glow.cover.webp"
+      "file": "assets/glow.cover.webp",
+      "prompt": "Glow mask for painting.cover, 3840x2160: a pure black frame with six small bright warm dots, three at lower left and three at lower right, at the positions of the cottage windows in the cover painting. Nothing else is lit.",
+      "lore": "Glow mask for the cover: six small warm lights, the lit windows of the cottages below the keep. Everything else is black."
     },
     "painting.ch1-the-roads": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.ch1-the-roads.webp"
+      "file": "assets/painting.ch1-the-roads.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Chapter 1 card: a dead, misty forest road, felled trunks lying across the foreground, bare trees either side, the ruined keep faint on its hill in the grey distance. No figures.",
+      "lore": "Chapter 1 card: the forest road out of Greyford at grey morning, felled trees across it, the keep small on its far hill. No faces, no whole crest."
     },
     "painting.ch2-the-keep": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.ch2-the-keep.webp"
+      "file": "assets/painting.ch2-the-keep.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Chapter 2 card: the keep's great timber gate hanging open in a stone wall, worn steps climbing to it, cold mist pouring out, mossy rock at the right. No figures.",
+      "lore": "Chapter 2 card: the keep close up, gate hanging open, steps going down under it, cold mist rising. Same keep as the cover."
     },
     "painting.ch3-the-tower": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.ch3-the-tower.webp"
+      "file": "assets/painting.ch3-the-tower.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Chapter 3 card: open grassland at dusk, the dark Tower alone on the horizon, a small iron-ringed round gate set into a grassy mound in the middle distance, heavy cloud. No figures.",
+      "lore": "Chapter 3 card: the Tower road across the Grass Sea at dusk, the Tower dark and far, the sealed gate small in the middle distance."
     },
     "painting.keep-sealed-door": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-sealed-door.webp"
+      "file": "assets/painting.keep-sealed-door.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. The Lock's gate: a huge iron-banded double door between two stone towers, a round iron boss with concentric rings at its centre, grey stone, dim cold light. No figures.",
+      "lore": "The Lock's gate: iron-bound, sealed with the Warden's crest on a round iron boss, a ring-sized hollow at its centre as the focal point."
     },
     "painting.finale-win": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.finale-win.webp"
+      "file": "assets/painting.finale-win.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Win scene: the top of the Tower at first light, a ring of battlements, a fallen suit of armour with a sword and a blue-grey cloak on the stones, a pale crystal shard standing beside it. No people, no sign of which choice was made.",
+      "lore": "Win scene for both endings: the top of the Tower at first light, the Warden's empty armour fallen, the shard's light gone dim. Must not show which choice was made."
     },
     "painting.finale-loss": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.finale-loss.webp"
+      "file": "assets/painting.finale-loss.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Loss scene: the dark Tower on its hill at dusk over a village of thatched cottages with every window unlit, a well in the lane, heavy cloud. No people, no single cause.",
+      "lore": "Loss scene for all three losses: the land under the Tower's shadow, Greyford dark, no lit windows. Shows no single cause."
     },
     "painting.seal-break-final": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.seal-break-final.webp"
+      "file": "assets/painting.seal-break-final.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. The seal breaking: the Tower on its hill under heavy grey-brown cloud, a red seal-wheel on its wall cracking apart as fragments fly off. Top fifth of the frame quiet sky so a banner can sit there.",
+      "lore": "The seal breaking: the Tower on its hill under heavy cloud, a red seal-wheel on its wall cracking apart as fragments fly off. Shared by all three seal breaks."
     },
     "painting.quest-herald": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.quest-herald.webp"
+      "file": "assets/painting.quest-herald.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A weathered man in a hooded brown cloak and tabard stands at a thatched village well holding a rolled map, cottages and a dirt track behind him, dusk.",
+      "lore": "The Herald's scene: Tomas at Greyford's well, a weathered man in a hooded cloak and tabard with a rolled map in his hand, the village lane and thatched roofs behind him. Dusk."
     },
     "painting.quest-ambush": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.quest-ambush.webp"
+      "file": "assets/painting.quest-ambush.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Raiders with bows and round shields crouch behind felled logs on a forest road, bare dark trees, a far keep silhouette in the haze. Figures small, no faces in detail.",
+      "lore": "The Ambush: felled trees across the Muted Forest road, bowmen half-hidden, shields with the crest scratched to a pale scar. No whole crest."
     },
     "painting.quest-shrine": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.quest-shrine.webp"
+      "file": "assets/painting.quest-shrine.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A ruined stone shrine on a low plinth: an ivy-covered arch over an altar block, a cold light in the niche, a path winding toward it, heavy cloud at dusk. No people.",
+      "lore": "The Shrine: a ruined stone shrine on a low plinth under an ivy-covered arch, a path winding up to it. In the story an oath is cut into the stone with the Warden's name under it, and the oath-blade lies beneath the altar."
     },
     "painting.quest-last-stand": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.quest-last-stand.webp"
+      "file": "assets/painting.quest-last-stand.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A line of armoured guards in dark mail with tall shields bearing a tower crest, spears raised, on open grass at dusk, the dark Tower behind them.",
+      "lore": "The Last Stand: the sworn guard in a locked shield line on the Grass Sea, his crest worn openly, the Tower behind them. Level 3 foe."
     },
     "item.tomas-map": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/item.tomas-map.webp"
+      "file": "assets/item.tomas-map.webp",
+      "prompt": "Oil painting on dark canvas, square 1:1, 1024x1024, one warm candle light, soot ground, impasto, no text. A worn parchment map of a keep's passages inked in brown, soft handled corners, a lit candle at the upper left.",
+      "lore": "Tomas's Map: a rolled sheet of the keep's old ways, drawn by Tomas's father. Ink gone brown, corners soft with handling. Gives +5 Wild on a spend."
     },
     "item.signet": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/item.signet.webp"
+      "file": "assets/item.signet.webp",
+      "prompt": "Oil painting on dark canvas, square 1:1, 1024x1024, one warm candle light, soot ground, impasto, no text. A heavy bronze signet ring bearing a tower-on-a-shield crest, resting on a worn stone block.",
+      "lore": "The Warden's Signet: a heavy ring with the crest (a tower on a shield). Taken in The Barrow from a skeletal hand. Opens The Lock; the ring is kept."
     },
     "item.oath-blade": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/item.oath-blade.webp"
+      "file": "assets/item.oath-blade.webp",
+      "prompt": "Oil painting on dark canvas, square 1:1, 1024x1024, one warm candle light, soot ground, impasto, no text. A plain steel longsword lying on a stone slab, a lit candle behind it.",
+      "lore": "The oath-blade: the sword he swore on, found under the shrine altar. Plain, worn, a lord's blade without ornament. +3 Wild against the Warden."
     },
     "foe.level-1": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.level-1.webp"
+      "file": "assets/foe.level-1.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Level 1 foes: three road raiders on a forest track, one behind a fallen trunk, round shields with the crest scratched off, mismatched gear, tall dark pines, grey-green light. Figures inside the middle 960 px.",
+      "lore": "Road raiders behind felled trees, bows drawn, shields with a crest scratched off. Level 1."
     },
     "foe.level-2": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.level-2.webp"
+      "file": "assets/foe.level-2.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Level 2 foes: three raiders in patched mail on a muddy track across open moor, an axe and round shields, dusk gold sky. Figures inside the middle 960 px.",
+      "lore": "Harder raiders in patched mail, crests still scratched off. Not the dead garrison, so the Barrow reveal holds."
     },
     "foe.level-3": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.level-3.webp"
+      "file": "assets/foe.level-3.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Level 3 foes: three of the Warden's sworn guard in dark mail with tall shields bearing his tower crest, one with a spear, on open grassland at dusk. Figures inside the middle 960 px.",
+      "lore": "The Warden's sworn guard in a shield line, his crest worn openly. Level 3, The Last Stand."
     },
     "foe.level-4": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.level-4.webp"
+      "file": "assets/foe.level-4.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Level 4 foes: three heavy oathsworn guards in dark plate with tower-crest shields before the dark Tower on its hill, blood-red sky. Figures inside the middle 960 px.",
+      "lore": "Heavier oathsworn guards in dark plate, the Tower behind them. Level 4, the Tower."
     },
     "foe.warden~phase-1": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.warden~phase-1.webp"
+      "file": "assets/foe.warden~phase-1.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. The Warden, an old bald grey-bearded man in battered plate, standing upright at the centre of the Tower's top ring of battlements, both hands on a sword planted point-down, grey dusk behind. In command.",
+      "lore": "The Warden upright at the top of the Tower: old, bald, grey-bearded, broken once-fine plate with his crest whole. In command."
     },
     "foe.warden~phase-2": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.warden~phase-2.webp"
+      "file": "assets/foe.warden~phase-2.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Same figure and composition as foe.warden~phase-1, now wounded: a cold pale light shows through the cracks of the armour, the sword raised in both hands. Never green.",
+      "lore": "The same man wounded. A cold grey-white light shows at the cracks of his armour. Never green."
     },
     "foe.warden~phase-3": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.warden~phase-3.webp"
+      "file": "assets/foe.warden~phase-3.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Same figure and composition as foe.warden~phase-1, now almost wholly spectral: armour and beard like frost, glowing cold white-grey, the sword raised overhead, the light at its strongest.",
+      "lore": "More Tower than man, barely held together, the cold light strongest. Not a false death."
     },
     "foe.keep-garrison": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/foe.keep-garrison.webp"
+      "file": "assets/foe.keep-garrison.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. The keep's dead garrison in a dark crypt: three armoured figures in rusted mail with shields and a spear, one crouched, rubble on the floor, deep shadow. Figures inside the middle 960 px.",
+      "lore": "The keep's dead garrison rising from the Barrow floor in rusted mail, shields bearing the Warden's crest whole. Shown only inside the Tomb."
     },
     "painting.keep-crypt~left-corridor": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~left-corridor.webp"
+      "file": "assets/painting.keep-crypt~left-corridor.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Left section, open way on: a low round arch at the far left leads into black, a stone sarcophagus on the right of the floor.",
+      "lore": "Barrow crypt, left section, open way on: rough stone vault, niches, damp. Only light is the party's. Ends at a low round arch beside a sarcophagus."
     },
     "painting.keep-crypt~left-wall": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~left-wall.webp"
+      "file": "assets/painting.keep-crypt~left-wall.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Left section, closed: the same view with the low round arch sealed shut, a stone sarcophagus on the right of the floor.",
+      "lore": "Barrow crypt, left section, closed by a wall: the low round arch bricked up."
     },
     "painting.keep-crypt~ahead-corridor": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~ahead-corridor.webp"
+      "file": "assets/painting.keep-crypt~ahead-corridor.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Ahead section, open way on: a tall pointed arch dead ahead with steps climbing into black.",
+      "lore": "Barrow crypt, ahead section, open way on: tall pointed arch with steps, rusted mail on a hook."
     },
     "painting.keep-crypt~ahead-wall": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~ahead-wall.webp"
+      "file": "assets/painting.keep-crypt~ahead-wall.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Ahead section, closed: the same view with the tall pointed arch filled with plain stone.",
+      "lore": "Barrow crypt, ahead section, closed: the pointed arch filled with stone."
     },
     "painting.keep-crypt~right-corridor": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~right-corridor.webp"
+      "file": "assets/painting.keep-crypt~right-corridor.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Right section, open way on: a ragged hole broken through the right-hand wall into black.",
+      "lore": "Barrow crypt, right section, open way on: a ragged broken hole in the wall."
     },
     "painting.keep-crypt~right-wall": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.keep-crypt~right-wall.webp"
+      "file": "assets/painting.keep-crypt~right-wall.webp",
+      "prompt": "Barrow crypt interior, portrait 1920x2160, one-point view down a stone vault, damp brown stone, wall niches, dark, a dull wet-stone floor, no figures, no text. Right section, closed: the same view with the broken hole choked with rubble.",
+      "lore": "Barrow crypt, right section, closed: the broken hole choked with rubble."
     },
     "painting.trap-pit": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.trap-pit.webp"
+      "file": "assets/painting.trap-pit.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. portrait 1920x2160. Trap: a hero's silhouette falling through a broken crypt floor, dust and flagstones flying, a dropped torch burning below.",
+      "lore": "Trap: the floor gives way under one falling hero. Dust, broken flagstone, dark below."
     },
     "painting.trap-falling-rocks": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.trap-falling-rocks.webp"
+      "file": "assets/painting.trap-falling-rocks.webp",
+      "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. portrait 1920x2160. Trap: rocks and rubble crashing down from the vault in streaks of dust toward a dropped torch and shield on the floor. No figures, so it fits any party size.",
+      "lore": "Trap: stones crashing from the vault. Shows only stones, a dropped shield and a fallen torch, so it fits any party size."
     },
     "painting.tower-basement-map": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.tower-basement-map.webp"
+      "file": "assets/painting.tower-basement-map.webp",
+      "prompt": "Top-down circular Tower plan on aged brown parchment, portrait 1920x2160, rough ink and a soft wash, no text, no flagstone grid, the middle left empty because the engine draws rooms over it. Basement: a thick round wall with a stair at the top left and a stair at the bottom centre.",
+      "lore": "Tower basement plan: top-down, rough-hewn, damp, aged ink on dark parchment. The engine draws rooms over it."
     },
     "painting.tower-main-map": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.tower-main-map.webp"
+      "file": "assets/painting.tower-main-map.webp",
+      "prompt": "Top-down circular Tower plan on aged brown parchment, portrait 1920x2160, rough ink and a soft wash, no text, no flagstone grid, the middle left empty because the engine draws rooms over it. Main level: a thick round wall with a gate at the top, a stair at the bottom and a spiral stair at the right.",
+      "lore": "Tower main level plan: top-down great hall stone, a soft wash and no flagstone grid."
     },
     "painting.tower-top-map": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/painting.tower-top-map.webp"
+      "file": "assets/painting.tower-top-map.webp",
+      "prompt": "Top-down circular Tower plan on aged brown parchment, portrait 1920x2160, rough ink and a soft wash, no text, no flagstone grid, the middle left empty because the engine draws rooms over it. Top level: the open battlement ring with merlons and one stair head at the top left, no trapdoor.",
+      "lore": "Tower top plan: the open battlement ring, merlons and stair head, no trapdoor. Where the Warden waits."
     },
     "seal-break.01~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/seal-break.01~vo-01.m4a"
+      "file": "assets/seal-break.01~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 12.8 s, grim and plain. Speak the caption text of this line (`seal-break.01~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 1 seal break, spoken over painting.seal-break-final. Locked/accepted words: \"The roads are clear, and a seal breaks like an old oath giving way. Ahead stands the Ruined Keep.\" DEC-834 grim and plain."
     },
     "seal-break.01~vo-01.caption": {
       "type": "atomic",
@@ -275,7 +355,9 @@
     "chapter-card.01~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/chapter-card.01~vo-01.m4a"
+      "file": "assets/chapter-card.01~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 6.7 s, grim and plain. Speak the caption text of this line (`chapter-card.01~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 1 card, after the title (the goal line). Locked/accepted words: \"Hear the herald in Greyford. Then open the forest road.\" DEC-834 grim and plain."
     },
     "chapter-card.01~vo-01.caption": {
       "type": "atomic",
@@ -294,7 +376,9 @@
     "chapter-card.02~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/chapter-card.02~vo-01.m4a"
+      "file": "assets/chapter-card.02~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 9.8 s, grim and plain. Speak the caption text of this line (`chapter-card.02~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 2 card (the goal line). Locked/accepted words: \"Go down into the barrow under the old keep. Find the shrine on the road beside it.\" DEC-834 grim and plain."
     },
     "chapter-card.02~vo-01.caption": {
       "type": "atomic",
@@ -313,7 +397,9 @@
     "chapter-card.03~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/chapter-card.03~vo-01.m4a"
+      "file": "assets/chapter-card.03~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.3 s, grim and plain. Speak the caption text of this line (`chapter-card.03~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 3 card (the goal line). Locked/accepted words: \"Open the sealed gate on the Tower road. Break his guard on the Grass Sea. Then climb.\" DEC-834 grim and plain."
     },
     "chapter-card.03~vo-01.caption": {
       "type": "atomic",
@@ -332,7 +418,9 @@
     "chapter-win.01~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/chapter-win.01~vo-01.m4a"
+      "file": "assets/chapter-win.01~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 12.8 s, grim and plain. Speak the caption text of this line (`chapter-win.01~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 1 won; the first sight of the keep's fire. Locked/accepted words: \"The roads are open. On the far hill, a fire burns in the old keep, where no one has lived for forty years.\" DEC-834 grim and plain."
     },
     "chapter-win.01~vo-01.caption": {
       "type": "atomic",
@@ -351,7 +439,9 @@
     "chapter-win.03~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/chapter-win.03~vo-01.m4a"
+      "file": "assets/chapter-win.03~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.7 s, grim and plain. Speak the caption text of this line (`chapter-win.03~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 3 won, before the Tower. Locked/accepted words: \"The gate is open and the last stand held. The Warden's door is open, for now.\" DEC-834 grim and plain."
     },
     "chapter-win.03~vo-01.caption": {
       "type": "atomic",
@@ -370,7 +460,9 @@
     "seal-break.02~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/seal-break.02~vo-01.m4a"
+      "file": "assets/seal-break.02~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.0 s, grim and plain. Speak the caption text of this line (`seal-break.02~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 2 seal break. Locked/accepted words: \"The Keep gives up its dead, and a second seal cracks. The Tower waits.\" DEC-834 grim and plain."
     },
     "seal-break.02~vo-01.caption": {
       "type": "atomic",
@@ -389,7 +481,9 @@
     "seal-break.03~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/seal-break.03~vo-01.m4a"
+      "file": "assets/seal-break.03~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.2 s, grim and plain. Speak the caption text of this line (`seal-break.03~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: chapter 3 seal break; the third seal is 'The Warden's Seal'. Locked/accepted words: \"The last stand holds, and the third seal breaks. Only the Warden remains.\" DEC-834 grim and plain."
     },
     "seal-break.03~vo-01.caption": {
       "type": "atomic",
@@ -408,7 +502,9 @@
     "finale-win.shattered~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-win.shattered~vo-01.m4a"
+      "file": "assets/finale-win.shattered~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 8.8 s, grim and plain. Speak the caption text of this line (`finale-win.shattered~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: win ending, Shatter the shard. Locked/accepted words: \"The shard shatters. The Tower's call goes quiet, and the roads are yours.\" DEC-834 grim and plain."
     },
     "finale-win.shattered~vo-01.caption": {
       "type": "atomic",
@@ -427,7 +523,9 @@
     "finale-win.oath~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-win.oath~vo-01.m4a"
+      "file": "assets/finale-win.oath~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.6 s, grim and plain. Speak the caption text of this line (`finale-win.oath~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: win ending, Swear the oath. Locked/accepted words: \"You swear his oath and take up his watch. The Tower called to him once. It will call to you.\" DEC-834 grim and plain."
     },
     "finale-win.oath~vo-01.caption": {
       "type": "atomic",
@@ -446,7 +544,9 @@
     "finale-loss.skulls~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-loss.skulls~vo-01.m4a"
+      "file": "assets/finale-loss.skulls~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 13.6 s, grim and plain. Speak the caption text of this line (`finale-loss.skulls~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: loss ending, last skull falls. Locked/accepted words: \"The last skull falls. The Tower's shadow covers the land, and the roads are his for good.\" DEC-834 grim and plain."
     },
     "finale-loss.skulls~vo-01.caption": {
       "type": "atomic",
@@ -465,7 +565,9 @@
     "finale-loss.corruption~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-loss.corruption~vo-01.m4a"
+      "file": "assets/finale-loss.corruption~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 9.4 s, grim and plain. Speak the caption text of this line (`finale-loss.corruption~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: loss ending, a hero goes to the Tower's call; avoids naming the mark. Locked/accepted words: \"One of you hears the Tower call, and goes to it. Without them, the hunt is over.\" DEC-834 grim and plain."
     },
     "finale-loss.corruption~vo-01.caption": {
       "type": "atomic",
@@ -484,7 +586,9 @@
     "finale-loss.fallen-buildings~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-loss.fallen-buildings~vo-01.m4a"
+      "file": "assets/finale-loss.fallen-buildings~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 11.1 s, grim and plain. Speak the caption text of this line (`finale-loss.fallen-buildings~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: loss ending, four strongholds fallen. Locked/accepted words: \"Four strongholds have fallen. There is nowhere left to hold, and his raiders own the land.\" DEC-834 grim and plain."
     },
     "finale-loss.fallen-buildings~vo-01.caption": {
       "type": "atomic",
@@ -504,6 +608,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/lock.opening~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 12.2 s, grim and plain. Speak the caption text of this line (`lock.opening~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: The Lock opening, while the choice is open. Locked/accepted words: \"The gate on the Tower road is sealed with iron and the Warden's crest. In the middle is a hollow the size of a ring.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "lock.opening~vo-01.caption": {
@@ -524,6 +630,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/lock.walked-away~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 8.6 s, grim and plain. Speak the caption text of this line (`lock.walked-away~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: The Lock after Walk away (locked 2026-12-04); points back to the hollow without naming the Signet. Locked/accepted words: \"The gate stays shut. Whatever fits that hollow, you don't have it yet.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "lock.walked-away~vo-01.caption": {
@@ -544,6 +652,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/last-stand.opening~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 11.9 s, grim and plain. Speak the caption text of this line (`last-stand.opening~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: The Last Stand opening, while the choice is open. Locked/accepted words: \"On the Grass Sea, his sworn guard waits in a line, shields locked. They wear his crest openly now.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "last-stand.opening~vo-01.caption": {
@@ -564,6 +674,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/last-stand.fight-won~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.4 s, grim and plain. Speak the caption text of this line (`last-stand.fight-won~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: The Last Stand won by Hold the line. Locked/accepted words: \"The last of his guard goes down in the grass. Nothing stands between you and the Tower.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "last-stand.fight-won~vo-01.caption": {
@@ -584,6 +696,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/ambush.fight-won~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 10.0 s, grim and plain. Speak the caption text of this line (`ambush.fight-won~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: The Ambush won by Fight; the crest clue pays off in The Barrow. Locked/accepted words: \"The last raider runs. Every scratched crest on their shields was the same shape.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "ambush.fight-won~vo-01.caption": {
@@ -604,6 +718,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/boss.opening~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 13.1 s, grim and plain. Speak the caption text of this line (`boss.opening~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: boss screen, first Fight or Retreat; locked C5/08 wording. Locked/accepted words: \"The Warden waits at the top, in what is left of his armour. \"I kept it forty years,\" he says. \"Then it spoke.\"\" DEC-834 grim and plain.",
       "status": "final"
     },
     "boss.opening~vo-01.caption": {
@@ -624,6 +740,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/board.phase~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 3.1 s, grim and plain. Speak the caption text of this line (`board.phase~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: each Warden phase change (C5/08 locked slot board.phase). Locked/accepted words: \"The Warden changes.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "board.phase~vo-01.caption": {
@@ -644,6 +762,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/board.falls~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 3.0 s, grim and plain. Speak the caption text of this line (`board.falls~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: the Warden falls (C5/08 locked slot board.falls). Locked/accepted words: \"The Warden falls.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "board.falls~vo-01.caption": {
@@ -664,6 +784,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/finale-tie.again~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 5.4 s, grim and plain. Speak the caption text of this line (`finale-tie.again~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: finale vote tied again; the draw decides. Locked/accepted words: \"Tied again. The draw decides.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "finale-tie.again~vo-01.caption": {
@@ -684,6 +806,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/last-choice.line~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 15.1 s, grim and plain. Speak the caption text of this line (`last-choice.line~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: the last choice after the Warden falls; carries the shard he swore to guard. Locked/accepted words: \"The Warden falls. Beneath the keep lies the shard he swore to guard.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "last-choice.line~vo-01.caption": {
@@ -704,6 +828,8 @@
       "type": "atomic",
       "kind": "voice",
       "file": "assets/tie.line~vo-01.m4a",
+      "prompt": "Narrator voice (Charon, \"slow, low storyteller\"), default mood, one TTS clip of about 4.2 s, grim and plain. Speak the caption text of this line (`tie.line~vo-01.caption`) exactly as written.",
+      "lore": "Loremaster (Charon) line. Plays at: finale vote tied; vote once more. Locked/accepted words: \"A tie. Vote once more.\" DEC-834 grim and plain.",
       "status": "final"
     },
     "tie.line~vo-01.caption": {
@@ -724,52 +850,72 @@
       "type": "atomic",
       "kind": "sfx",
       "file": "assets/snd.warden-phase.m4a",
+      "prompt": "2.5 s mono one-shot (as shipped). Phase-change sound for the Warden: stone cracking over a low cold tone, then a single iron note. Short and dry.",
+      "lore": "Phase-change sound for the Warden: stone cracking over a low cold tone, one iron note. Short and dry.",
       "status": "final"
     },
     "amb.night1-ambient": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/night1-ambient.m4a"
+      "file": "audio/night1-ambient.m4a",
+      "prompt": "Seamless 100 s stereo loop (as shipped). Night on the forest roads: thin wind through bare trees, a far dog, creaking cart wood. No music, no melody. Sits under narration.",
+      "lore": "Chapter 1 bed: night on the roads, wind in thin trees, a far dog, cart wood creaking. No music."
     },
     "amb.night2-ambient": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/night2-ambient.m4a"
+      "file": "audio/night2-ambient.m4a",
+      "prompt": "Seamless 90 s stereo loop (as shipped). Colder night for chapters 2 and 3: wind through broken stone and a low hollow drone, the Tower waiting under it. No music.",
+      "lore": "Chapter 2 and 3 bed: colder, wind through broken stone, a low hollow drone. Keeps the Tower waiting under it."
     },
     "amb.startup-ambient": {
       "type": "atomic",
       "kind": "ambient",
-      "file": "audio/startup-ambient.m4a"
+      "file": "audio/startup-ambient.m4a",
+      "prompt": "Seamless 96 s stereo loop (as shipped). Pack start bed over Egan's End at dusk: wind in grass, thatch creaking, a well rope. Quiet, nothing yet wrong. No music.",
+      "lore": "Pack start bed over Egan's End: wind in grass, thatch creaking, a well rope. Dusk, quiet, nothing yet wrong."
     },
     "mus.pg": {
       "type": "atomic",
       "kind": "music",
-      "file": "audio/pg-music.m4a"
+      "file": "audio/pg-music.m4a",
+      "prompt": "150 s stereo music cue (as shipped). Herald scene music: sparse and slow, one low string and a hand drum. Tired, waiting. No hero theme.",
+      "lore": "Herald scene music (pg = proving grounds flag): sparse, slow, one low string and a hand drum. Tired, waiting, no hero theme."
     },
     "por.warden": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/por.warden.png"
+      "file": "assets/por.warden.png",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, same crop as portrait.hero-a to hero-f: face about 60% of the frame height, eyes about 38% from the top, turned about 3/4, eyes to camera, mouth fully visible and unobstructed in a relaxed closed REST pose, no hand near the face. Chiaroscuro against a dark soot ground, one warm side light (candle or firelight) from camera left, deep shadow on the far side. Weathered, specific face, plain period costume, same impasto and palette as the backdrops. Full-bleed, no border, no text. Old man past seventy, tall and wasted, bald, grey-bearded, grey skin; broken once-fine plate with his crest (a tower on a shield) whole on the breastplate; helmet off; upright, formal, in command, no heat; at most a faint cold grey-white light at one gorget crack. Likeness ref: `foe.warden~phase-1` (same face, beard, armour).",
+      "lore": "The Warden, calm: old, bald, grey-bearded, long face, grey skin, broken plate with his crest whole. Upright, formal, spent. Looks past the viewer. Placeholder file for now; the real portrait is not yet made."
     },
     "por.warden~enraged": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/por.warden~enraged.png"
+      "file": "assets/por.warden~enraged.png",
+      "prompt": "Head-and-shoulders oil portrait, square 1:1, same crop as portrait.hero-a to hero-f: face about 60% of the frame height, eyes about 38% from the top, turned about 3/4, eyes to camera, mouth fully visible and unobstructed in a relaxed closed REST pose, no hand near the face. Chiaroscuro against a dark soot ground, one warm side light (candle or firelight) from camera left, deep shadow on the far side. Weathered, specific face, plain period costume, same impasto and palette as the backdrops. Full-bleed, no border, no text. Same man, crop and lighting; brows driven down, lips drawn back off clenched teeth, jaw set; warmer flame light from below-left; the cold grey-white light at the cracks stronger. Never green.",
+      "lore": "The Warden enraged: same face, teeth bared, brow down, cold grey-white light in the eyes. Never green. Placeholder file for now; the real portrait is not yet made."
     },
     "mouth.warden": {
       "type": "atomic",
       "kind": "mouth_set",
-      "file": "assets/mouth.warden.png"
+      "file": "assets/mouth.warden.png",
+      "prompt": "Mouth set for the Warden, composited from the approved por.warden portrait: keep every pixel of the face identical and change only the mouth, lips and jaw inside the anchor box, one frame per mouth shape (rest, closed lips, teeth nearly closed, half open, wide open, rounded, puckered, teeth on lip). Tight, bearded, little jaw movement. The frame count and size are not yet settled.",
+      "lore": "Mouth set for the Warden: tight, bearded, speaks with little jaw movement. Placeholder file for now; the real frames are not yet made."
     },
     "mouth.warden~enraged": {
       "type": "atomic",
       "kind": "mouth_set",
-      "file": "assets/mouth.warden~enraged.png"
+      "file": "assets/mouth.warden~enraged.png",
+      "prompt": "Mouth set for the enraged Warden, composited from por.warden~enraged on the same plan as mouth.warden: wide, bared teeth, hard consonants. The frame count and size are not yet settled.",
+      "lore": "Mouth set for the enraged Warden: wide, bared teeth, hard consonants. Placeholder file for now; the real frames are not yet made."
     },
     "anchor.warden": {
       "type": "atomic",
       "kind": "portrait",
-      "file": "assets/anchor.warden.png"
+      "file": "assets/anchor.warden.png",
+      "prompt": "Anchor frame for the Warden: the neutral rest-pose registration frame of por.warden, face centred, eyes on the upper third, with the mouth box marked in the sidecar so the mouth set aligns.",
+      "lore": "Anchor for the Warden: where his face sits on the board so the mouth set aligns. Face centred, eyes at the upper third. Placeholder file for now."
     },
     "pool.listen": {
       "type": "pool",
@@ -780,7 +926,9 @@
     "bd.egans-end": {
       "type": "atomic",
       "kind": "image",
-      "file": "assets/bd.egans-end.webp"
+      "file": "assets/bd.egans-end.webp",
+      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. Egan's End at dusk: a windswept grassland settlement (the village of Greyford), thatched roofs, a few warm windows, the dark keep small on a distant hill. A different view from painting.cover: wider, lower, a track in the foreground. This is the very first scene.",
+      "lore": "Egan's End, Greyford's edge on the grasslands at dusk: thatch roofs, a well, empty cart ruts leaving by three roads. No keep fire yet. Placeholder file for now; the real backdrop is not yet made."
     },
     "seq.egans-end.first": {
       "type": "chain",

@@ -1,5 +1,13 @@
 # The Ruined Keep copy: battle-option quests (#850)
 
+> **Status: pack-v2 era note. Superseded by pack-v3 (banner added 2026-12-10).** This note was written before the pack moved to `pack.json` (format `pack-v3`). The words in it are still the accepted text; the file paths and loader details below are not current. Read them like this:
+>
+> - `packs/test/pack.yaml` is now this repo's `pack.json`; the spoken lines are `<id>` voice assets with `<id>.caption` captions and `<id>.say` composites.
+> - The `placeholder` status and "a `draft` line with no file fails `pack:lint` P2-2" no longer apply. The only statuses are `draft` and `final` (missing means final). A media asset needs a `file` (A1-19), and a release build fails on `status: "draft"` (A1-20).
+> - `research/stories/ruined-keep/script.md` (the accepted script) is not in the bloodtower repo any more; the caption text in `pack.json` is now the authoritative wording.
+> - All five lines below match their captions in `pack.json` word for word.
+> - Engine paths (`apps/bloodtower/src/...`) are as of the original note; check them against the bloodtower repo before relying on them.
+
 Final player-facing text for issue #850 (follow-up to PR #838), by Loremaster. Round 1 wrote the note (2026-12-03). Round 2 (2026-12-04, Bob via Warden) wires the lines into code and declares the voice rows. Every line is word for word from `research/stories/ruined-keep/script.md` (accepted by Bob, 2026-11-06), except The Lock's Walk away line marked below.
 
 **Where the words live.** Quest titles, openings and results are in `QUEST_COPY` in `apps/bloodtower/src/web/components/board/QuestScene.tsx`. The iPad's Fight heading is `FIGHT_HEADS` in `apps/bloodtower/src/web/components/device/PlaceMenu.tsx`. The spoken lines are `line` rows in `packs/test/pack.yaml` (status `placeholder`: a `draft` line with no file fails `pack:lint` P2-2). The tests that pin the pack's rows and ids (`demoPack.test.ts`, `needs.test.ts`, `lint.test.ts`) list them too.
