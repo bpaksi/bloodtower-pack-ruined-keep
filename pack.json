@@ -503,7 +503,8 @@
     "lock.opening~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/lock.opening~vo-01.m4a"
+      "file": "assets/lock.opening~vo-01.m4a",
+      "status": "final"
     },
     "lock.opening~vo-01.caption": {
       "type": "atomic",
@@ -522,7 +523,8 @@
     "lock.walked-away~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/lock.walked-away~vo-01.m4a"
+      "file": "assets/lock.walked-away~vo-01.m4a",
+      "status": "final"
     },
     "lock.walked-away~vo-01.caption": {
       "type": "atomic",
@@ -541,7 +543,8 @@
     "last-stand.opening~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/last-stand.opening~vo-01.m4a"
+      "file": "assets/last-stand.opening~vo-01.m4a",
+      "status": "final"
     },
     "last-stand.opening~vo-01.caption": {
       "type": "atomic",
@@ -560,7 +563,8 @@
     "last-stand.fight-won~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/last-stand.fight-won~vo-01.m4a"
+      "file": "assets/last-stand.fight-won~vo-01.m4a",
+      "status": "final"
     },
     "last-stand.fight-won~vo-01.caption": {
       "type": "atomic",
@@ -579,7 +583,8 @@
     "ambush.fight-won~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/ambush.fight-won~vo-01.m4a"
+      "file": "assets/ambush.fight-won~vo-01.m4a",
+      "status": "final"
     },
     "ambush.fight-won~vo-01.caption": {
       "type": "atomic",
@@ -598,7 +603,8 @@
     "boss.opening~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/boss.opening~vo-01.m4a"
+      "file": "assets/boss.opening~vo-01.m4a",
+      "status": "final"
     },
     "boss.opening~vo-01.caption": {
       "type": "atomic",
@@ -617,7 +623,8 @@
     "board.phase~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/board.phase~vo-01.m4a"
+      "file": "assets/board.phase~vo-01.m4a",
+      "status": "final"
     },
     "board.phase~vo-01.caption": {
       "type": "atomic",
@@ -636,7 +643,8 @@
     "board.falls~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/board.falls~vo-01.m4a"
+      "file": "assets/board.falls~vo-01.m4a",
+      "status": "final"
     },
     "board.falls~vo-01.caption": {
       "type": "atomic",
@@ -655,7 +663,8 @@
     "finale-tie.again~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/finale-tie.again~vo-01.m4a"
+      "file": "assets/finale-tie.again~vo-01.m4a",
+      "status": "final"
     },
     "finale-tie.again~vo-01.caption": {
       "type": "atomic",
@@ -674,7 +683,8 @@
     "last-choice.line~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/last-choice.line~vo-01.m4a"
+      "file": "assets/last-choice.line~vo-01.m4a",
+      "status": "final"
     },
     "last-choice.line~vo-01.caption": {
       "type": "atomic",
@@ -693,7 +703,8 @@
     "tie.line~vo-01": {
       "type": "atomic",
       "kind": "voice",
-      "file": "assets/tie.line~vo-01.m4a"
+      "file": "assets/tie.line~vo-01.m4a",
+      "status": "final"
     },
     "tie.line~vo-01.caption": {
       "type": "atomic",
@@ -712,7 +723,8 @@
     "snd.warden-phase": {
       "type": "atomic",
       "kind": "sfx",
-      "file": "assets/snd.warden-phase.m4a"
+      "file": "assets/snd.warden-phase.m4a",
+      "status": "final"
     },
     "amb.night1-ambient": {
       "type": "atomic",
@@ -1512,7 +1524,9 @@
         "value": {
           "type": "atomic",
           "kind": "sfx",
-          "file": "assets/snd.battle_start.m4a"
+          "file": "assets/snd.battle_start.m4a",
+          "prompt": "3.0 s mono one-shot. Iron chain links rattle, a gate drops (low stone thud, then a heavier war-drum answer), a cracked low bell tolls, a cello swell under it. No brass; distinct from the base horn (-20 LUFS).",
+          "lore": "The keep's gate drops and its cracked bell answers."
         }
       }
     },
