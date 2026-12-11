@@ -1,0 +1,23 @@
+# Pack check on every pull request (bpaksi/bloodtower#1002).
+# Calls bloodtower's reusable pack-check workflow: Gitleaks with bloodtower's rules, then
+# `pnpm pack:check` (release compile plus the pack lint) on this story pack, against the base pack.
+# The two bloodtower refs are the same full commit SHA and move together. base-ref is a full
+# bloodtower-pack-base commit SHA; bump it when this story needs a newer base.
+name: check
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  check:
+    uses: bpaksi/bloodtower/.github/workflows/pack-check.yml@8481a6da7ebd82f3a86bcd12319909532765f573
+    with:
+      bloodtower-ref: 8481a6da7ebd82f3a86bcd12319909532765f573
+      pack-path: "."
+      base-repository: bpaksi/bloodtower-pack-base
+      base-ref: db8df4017e8ee457e9f7dd3b590b0acc3a6f5658
+      base-path: "."
