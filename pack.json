@@ -54,6 +54,15 @@
             }
           }
         }
+      },
+      "profile": {
+        "race": "Human (tower-touched)",
+        "age": "Old; has held the keep forty years",
+        "coloring": "Bald, grey-bearded, weathered pale skin; cold white-grey light shows through armour cracks when wounded (never green)",
+        "attire": "Broken once-fine plate bearing his intact tower-on-a-shield crest, blue-grey cloak, longsword",
+        "cadence": "Grim, plain, spare; speaks like a soldier who kept a watch too long",
+        "motivation": "Once swore to guard the shard beneath the keep and protect Greyford from the Tower, keeping the village's dead asleep. After forty years the Tower spoke and turned him. Now he serves the Tower: his raiders seized Greyford's winter grain and stacked the sealed sacks in The Barrow to starve the village into kneeling and swearing allegiance to the Tower. He will return the grain only if Greyford submits.",
+        "notes": "DEC-984..989: Keep his allegiance hidden until The Barrow (raiders scratch his crest off their shields). He can summon only those who swore to him in life—his dead garrison in The Barrow, marked by his intact crest. The shard still holds Greyford's other dead asleep. Defeating him frees Greyford in both endings."
       }
     }
   },
@@ -133,7 +142,7 @@
       "kind": "image",
       "file": "assets/painting.finale-win.webp",
       "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Win scene: the top of the Tower at first light, a ring of battlements, a fallen suit of armour with a sword and a blue-grey cloak on the stones, a pale crystal shard standing beside it. No people, no sign of which choice was made.",
-      "lore": "Win scene for both endings: the top of the Tower at first light, the Warden's empty armour fallen, the shard's light gone dim. Must not show which choice was made."
+      "lore": "Win scene for both endings: the top of the Tower at first light, the Warden's empty armour fallen, the shard's light gone dim. Must not show which choice was made. Review note (#1148, DEC-988): approved SCR-018 shattering narration (finale-win.shattered~vo-01) ends with the roads free; review this illustration and any closing beat with Bob for how to show Greyford's restless dead stirring if the shard is shattered."
     },
     "painting.finale-loss": {
       "type": "atomic",
@@ -154,21 +163,21 @@
       "kind": "image",
       "file": "assets/painting.quest-herald.webp",
       "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A weathered man in a hooded brown cloak and tabard stands at a thatched village well holding a rolled map, cottages and a dirt track behind him, dusk.",
-      "lore": "The Herald's scene: Tomas at Greyford's well, a weathered man in a hooded cloak and tabard with a rolled map in his hand, the village lane and thatched roofs behind him. Dusk."
+      "lore": "The Herald's scene: Tomas at Greyford's well at dusk with his rolled map, thatched roofs and lane behind him. Story cue (#1148, DEC-985): place one empty grain sack stamped with Greyford's dark millstone mark beside Tomas at the well (distinct from the Warden's crest) to foreshadow the stolen winter grain found in The Barrow. Flagged for art review before any re-render."
     },
     "painting.quest-ambush": {
       "type": "atomic",
       "kind": "image",
       "file": "assets/painting.quest-ambush.webp",
       "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. Raiders with bows and round shields crouch behind felled logs on a forest road, bare dark trees, a far keep silhouette in the haze. Figures small, no faces in detail.",
-      "lore": "The Ambush: felled trees across the Muted Forest road, bowmen half-hidden, shields with the crest scratched to a pale scar. No whole crest."
+      "lore": "The Ambush (DEC-984): felled trees across the Muted Forest road, bowmen half-hidden, shields with the Warden's crest scratched down to a pale scar so his allegiance stays hidden until The Barrow. No whole crest."
     },
     "painting.quest-shrine": {
       "type": "atomic",
       "kind": "image",
       "file": "assets/painting.quest-shrine.webp",
       "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. A ruined stone shrine on a low plinth: an ivy-covered arch over an altar block, a cold light in the niche, a path winding toward it, heavy cloud at dusk. No people.",
-      "lore": "The Shrine: a ruined stone shrine on a low plinth under an ivy-covered arch, a path winding up to it. In the story an oath is cut into the stone with the Warden's name under it, and the oath-blade lies beneath the altar."
+      "lore": "The Shrine (optional; DEC-987, DEC-988): a ruined stone shrine under an ivy-covered arch. Deepens the Warden's history: carved into the stone is his first oath—to guard the shard, protect Greyford from the Tower, and keep the village's dead asleep—before he broke it to serve the Tower. The oath-blade lies beneath the altar."
     },
     "painting.quest-last-stand": {
       "type": "atomic",
@@ -189,7 +198,7 @@
       "kind": "image",
       "file": "assets/item.signet.webp",
       "prompt": "Oil painting on dark canvas, square 1:1, 1024x1024, one warm candle light, soot ground, impasto, no text. A heavy bronze signet ring bearing a tower-on-a-shield crest, resting on a worn stone block.",
-      "lore": "The Warden's Signet: a heavy ring with the crest (a tower on a shield). Taken in The Barrow from a skeletal hand. Opens The Lock; the ring is kept."
+      "lore": "The Warden's Signet (DEC-984, DEC-989): a heavy bronze ring with his intact tower-on-a-shield crest, taken in The Barrow from a skeletal hand. Matches the dead garrison's shields, supplies the missing shape scratched off the raiders' shields, and opens The Lock; the ring is kept."
     },
     "item.oath-blade": {
       "type": "atomic",
@@ -252,7 +261,7 @@
       "kind": "image",
       "file": "assets/foe.keep-garrison.webp",
       "prompt": "Grim low-fantasy oil painting on canvas, visible impasto and canvas grain, soot-brown palette with one band of dying amber, no text, border or UI. 16:9, 1920x1080. The keep's dead garrison in a dark crypt: three armoured figures in rusted mail with shields and a spear, one crouched, rubble on the floor, deep shadow. Figures inside the middle 960 px.",
-      "lore": "The keep's dead garrison rising from the Barrow floor in rusted mail, shields bearing the Warden's crest whole. Shown only inside the Tomb."
+      "lore": "The Barrow reveal (DEC-984, DEC-985, DEC-986, DEC-989): the keep's dead garrison rising in rusted mail, shields bearing the Warden's intact tower-on-a-shield crest—the shape scratched off the raiders' shields, marking soldiers bound by oath to answer his summons forty years after death. Story cue (#1148): show Greyford's full winter grain sacks, stamped with the village millstone mark and still bearing unbroken seals, stacked beside the rising garrison. Shown only inside the Tomb; flagged for art review."
     },
     "painting.keep-crypt~left-corridor": {
       "type": "atomic",
@@ -927,8 +936,8 @@
       "type": "atomic",
       "kind": "image",
       "file": "assets/bd.egans-end.webp",
-      "prompt": "Oil painting on canvas in a grim, plain low-fantasy register, like a 1978 rulebook plate repainted in oils. Visible impasto brushwork, fine canvas grain, soft craquelure; no photographic gloss, no digital sheen. Palette: about 70% void/soot browns (#0b0806 to #3b2a1e), weathered umber, ochre and straw, ONE band of dying amber light (#f5c451 to #e8892b) used sparingly, blood red (#8e1b1b) only for danger or a crest; never green or blue-green. Heavy storm cloud or gloom, low horizon, dusk or grey-gold light, dark vignette. Weathered stone, thatch, tall dry grass, mud. 16:9, full-bleed, no border, no frame, no text, no letters, no logo, no UI. Subject inside the central 90%, key detail above the lower third, a simple dark foreground so it reads on a TV across a room. Egan's End at dusk: a windswept grassland settlement (the village of Greyford), thatched roofs, a few warm windows, the dark keep small on a distant hill. A different view from painting.cover: wider, lower, a track in the foreground. This is the very first scene.",
-      "lore": "Egan's End, Greyford's edge on the grasslands at dusk: thatch roofs, a well, empty cart ruts leaving by three roads. No keep fire yet. Placeholder file for now; the real backdrop is not yet made."
+      "prompt": "A full-bleed 16:9 oil painting for a 1920x1080 TV. Stand at a traveller's eye height on an empty muddy road entering Greyford at dusk. Two deep wheel ruts curve from the lower left toward a stone well just right of centre. On a nearer fence post beside the road hangs a single limp grain sack, its coarse pale cloth stamped with a simple dark millstone symbol. Beyond the well, a gap in the thatched roofs frames the tiny unlit keep high on the distant hill. A few windows glow. Nobody has come out. Paint the weight of a 1970s dark fantasy book plate: rough brush edges, black silhouettes, weathered umber and straw, a narrow strip of sickly amber sky beneath heavy clouds. A long angular shadow crosses the far fields and stops at the village edge; its source stays outside the frame. Keep the sack's mark, well and keep above the lower third and clear of the edges. No lettering, border, interface, visible Tower, heraldic crest or fire in the keep.",
+      "lore": "Watching reserve mood for Egan's End (DEC-990, #1136): quiet, unoccupied road into Greyford at dusk. Empty cart ruts lead to the stone well; a limp grain sack with Greyford's dark millstone mark hangs on a nearer fence post; the unlit keep sits on the distant hill; a few windows glow and nobody has come out. Source frame for Hungry and Furious shadow studies (see assets/art-brief-1136.md). Placeholder file for now; no art rendered or approved."
     },
     "seq.egans-end.first": {
       "type": "chain",
@@ -1264,7 +1273,15 @@
               },
               {
                 "speaker": "narrator",
-                "text": "Shatter it for good, or swear his oath and guard it in his place."
+                "text": "He once swore to guard Greyford from the Tower. His shard holds the village's dead asleep in their graves."
+              },
+              {
+                "speaker": "narrator",
+                "text": "Shatter the shard, and the Tower's call ends, but Greyford's restless dead will wake in the earth."
+              },
+              {
+                "speaker": "narrator",
+                "text": "Renew his first oath to guard Greyford, and the dead stay still, but the Tower will call to you in turn."
               }
             ]
           }
